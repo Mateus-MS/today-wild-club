@@ -1,0 +1,73 @@
+@use 'colors' as c;
+@use 'utilities/transitions' as u;
+@use 'utilities/breakpoints' as b;
+@use 'utilities/visibility' as v;
+
+:host{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 5dvw 1rem 5dvw;
+    position: sticky;
+    top: 0;
+    border-bottom: 1px solid c.$silver;
+    background-color: c.$pearl;
+}
+
+.links_holder {
+    gap: 1rem;
+    display: flex;
+    
+    @include v.hide-on-mobile();
+}
+
+.title {
+    @include b.on-desktop {
+        position: absolute;
+        transform: translateX(-50%);
+        left: 50%;
+    }
+}
+
+.actions_holder {
+    display: flex;
+    align-items: center;
+    gap: .25rem;
+}
+
+.action {
+    background-color: transparent;
+    border: 0px;
+    cursor: pointer;
+    padding: .5rem;
+    border-radius: 100px;
+    width: 2.5rem;
+    height: 2.5rem;
+    display: grid;
+    place-items: center;
+    color: c.$ink;
+
+    @include u.transition-colors();
+
+    &:hover {
+        background-color: c.$rose;
+    }
+
+    & img { 
+        width: 80%;
+        height: 80%;
+    }
+}
+
+.authenticate_actions {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    margin-left: .5rem;
+}
+
+hr {
+    border: 0px;
+    border-top: 1px solid c.$silver;
+    margin: 1rem 0px;
+}

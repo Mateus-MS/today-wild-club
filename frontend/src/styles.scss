@@ -1,0 +1,41 @@
+@use 'colors' as c;
+
+:root {
+    --color-ink: #{c.$ink};
+    --color-rose: #{c.$rose};
+    --color-red: #{c.$red};
+    --color-red-dark: #{c.$red-dark};
+    --color-silver: #{c.$silver};
+    --color-muted: #{c.$muted};
+    --color-pearl: #{c.$pearl};
+}
+
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+}
+
+li {
+    list-style: none;
+}
+
+@font-face {
+    font-family: 'brand-serif';
+    src: url('/fonts/brand-serif.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'brand-sans-serif';
+    src: url('/fonts/brand-sans-serif.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}

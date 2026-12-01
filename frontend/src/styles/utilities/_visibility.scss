@@ -1,0 +1,25 @@
+@use 'breakpoints' as bp;
+
+@mixin hide-on-mobile(){
+    @include bp.on-mobile {
+        display: none;
+    }
+} 
+
+@mixin hide-on-desktop{
+    @include bp.on-desktop {
+        display: none;
+    }
+}
+
+.hide-on-mobile {
+    @include bp.on-mobile {
+        display: none;
+    }
+}
+
+.hide-on-desktop {
+    @include bp.on-desktop {
+        display: none;
+    }
+}

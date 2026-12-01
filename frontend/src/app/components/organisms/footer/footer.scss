@@ -1,0 +1,65 @@
+@use 'colors' as c;
+@use 'utilities/breakpoints' as bp;
+@use 'utilities/transitions' as t;
+
+$soft: #b9aeb5;
+
+footer  {
+    background-color: c.$ink;
+    color: c.$pearl;
+
+    width: 100%;
+    height: fit-content;
+    padding: 5dvh 5dvw;
+    
+    @include bp.on-desktop {
+        height: 100dvh;
+    }
+}
+
+.lead {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.news {
+    h3 {
+        max-width: 8em;
+        letter-spacing: -.01em;
+        text-wrap: balance;
+
+        font-size: clamp(36px, 4.2vw, 62px);
+        line-height: 1.02;
+        font-family: 'brand-serif';
+    }
+
+    p {
+        margin: 1rem 0px 1.5rem 0px;
+        max-width: 42ch;
+        font-family: 'brand-sans-serif';
+        color: $soft;
+    }
+}
+
+.form-holder{
+    width: 100%;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: .5rem;
+
+    & app-button:hover {
+        img {
+            @include t.transition-transform();
+
+            transform: translateX(.20rem);
+        }
+    }
+
+    .button-content {
+        display: flex;
+        align-items: center;
+        gap: .5rem;
+    }
+}

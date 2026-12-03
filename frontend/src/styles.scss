@@ -24,6 +24,11 @@ li {
     list-style: none;
 }
 
+p {
+    font-family: 'brand-sans-serif';
+    color: c.$muted;
+}
+
 @font-face {
     font-family: 'brand-serif';
     src: url('/fonts/brand-serif.woff2') format('woff2');

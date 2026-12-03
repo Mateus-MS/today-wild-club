@@ -1,6 +1,6 @@
 import { Component, input } from '@angular/core';
 
-export type ButtonVariant = 'heavy' | 'light';
+export type ButtonVariant = 'heavy' | 'light' | 'thin';
 
 @Component({
 	imports: [],
@@ -14,18 +14,22 @@ export type ButtonVariant = 'heavy' | 'light';
 		}
 
 		.btn{
+			display: grid;
+			place-items: center;
+
 			border-width: 1px;
 			border-style: solid;
 			border-radius: 1000px;
 			cursor: pointer;
-			padding: .5rem 1rem;
+			padding: var(--v-pad, .5rem) 1rem;
 			font-family: 'brand-sans-serif';
 			font-size: inherit;
 			font-weight: 600;
 			text-wrap: nowrap;
+			width: 100%;
 			height: 100%;
 
-			&--light {
+			&--thin {
 				background-color: var(--background-color, c.$pearl);
 				border-color: c.$ink;
 				color: c.$ink;
@@ -34,6 +38,17 @@ export type ButtonVariant = 'heavy' | 'light';
 				&:hover{
 					color: c.$pearl;
 					background-color: var(--background-hover-color, c.$ink);
+				}
+			}
+
+			&--light {
+				background-color: var(--background-color, c.$pearl);
+				border-color: c.$ink;
+				color: c.$ink;
+				@include t.transition-colors();
+
+				&:hover{
+					background-color: var(--background-hover-color, c.$rose);
 				}
 			}
 
@@ -53,6 +68,7 @@ export type ButtonVariant = 'heavy' | 'light';
 	template: `
 		<button
 			class="btn"
+			[class.btn--thin]="variant() === 'thin'"
 			[class.btn--light]="variant() === 'light'"
 			[class.btn--heavy]="variant() === 'heavy'"
 		>

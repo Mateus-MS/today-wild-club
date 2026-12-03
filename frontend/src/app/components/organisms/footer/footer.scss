@@ -5,6 +5,10 @@
 $soft: #b9aeb5;
 
 footer  {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    
     background-color: c.$ink;
     color: c.$pearl;
 
@@ -18,10 +22,15 @@ footer  {
 }
 
 .lead {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
+    display: flex;
+    flex-direction: column;
     gap: 1rem;
     margin-bottom: 2rem;
+
+    @include bp.on-desktop {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
 }
 
 .news {
@@ -36,24 +45,34 @@ footer  {
     }
 
     p {
+        color: c.$soft;
         margin: 1rem 0px 1.5rem 0px;
         max-width: 42ch;
-        font-family: 'brand-sans-serif';
-        color: $soft;
     }
 }
 
 .form-holder{
     width: 100%;
-    display: grid;
-    grid-template-columns: 2fr 1fr;
+    display: flex;
+    flex-direction: column;
     gap: .5rem;
 
-    & app-button:hover {
-        img {
-            @include t.transition-transform();
+    @include bp.on-desktop {
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+    }
 
-            transform: translateX(.20rem);
+    & app-button {
+        @include bp.on-desktop {
+            width: fit-content;
+        }
+
+        &:hover {
+            img {
+                @include t.transition-transform();
+
+                transform: translateX(.20rem);
+            }
         }
     }
 
@@ -61,5 +80,68 @@ footer  {
         display: flex;
         align-items: center;
         gap: .5rem;
+    }
+}
+
+.links-holder{
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: 1fr 1fr;
+    border-top: 1px solid c.$muted;
+    border-bottom: 1px solid c.$muted;
+    padding: 4rem 0px;
+
+    @include bp.on-desktop {
+        grid-template-columns: 1.3fr 1fr 1fr 1fr;
+        gap: unset;
+    }
+
+    .brand {
+        grid-column: 1 / -1;
+
+        @include bp.on-desktop {
+            grid-column: unset;
+        }
+    }
+
+    p {
+        max-width: 30ch;
+    }
+
+    h2 {
+        font-family: 'brand-sans-serif';
+        font-size: medium;
+        color: c.$rose;
+        margin-bottom: 1rem;
+    }
+
+    ul {
+        display: flex;
+        flex-direction: column;
+        gap: .75rem;
+        font-family: 'brand-sans-serif';
+        font-size: .85rem;
+
+        li {
+            width: fit-content;
+        }
+    }
+}
+
+.base {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-top: 2rem;
+
+    .policies {
+        display: flex;
+        gap: 1.2rem;
+
+        app-anchor {
+            font-size: .85rem;
+            letter-spacing: .5px;
+        }
     }
 }

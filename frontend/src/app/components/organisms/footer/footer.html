@@ -12,14 +12,7 @@
                     style="--input-radius: 100px;"
                 />
 
-                <app-button 
-                    variant="heavy" 
-                    style="
-                        --background-hover-color: var(--color-rose);
-                        --background-color: var(--color-pearl);
-                        --text-color: var(--color-ink);
-                    "
-                >
+                <app-button variant="light" style="--v-pad: 1rem;">
                     <div class="button-content">
                         <span>Quero entrar</span> <img src="svgs/icons/arrow.svg" />
                     </div>
@@ -30,16 +23,109 @@
         </div>
     </div>
 
-    <hr>
-
-    <div>
-        <div></div>
-        <div></div>
-        <div></div>
-        <div></div>
+    <div class="links-holder">
+        <div class="brand">
+            <app-brand-title variant="light" style="--font-size: 2.5rem;" />
+            <p>Feitas para não passar despercebidas. Feitas para serem lembradas.</p>
+        </div>
+        <div>
+            <h2>Loja</h2>
+            <ul>
+                <li>
+                    <app-anchor 
+                        label="Todas as peças" 
+                        redirectTo="shop" 
+                        style="--text-color: var(--color-pearl); --line-color: var(--color-pearl);" 
+                    />
+                </li>
+                <li>
+                    <app-anchor 
+                        label="Colares e gargantilhas" 
+                        redirectTo="shop" 
+                        style="--text-color: var(--color-pearl); --line-color: var(--color-pearl);" 
+                    />
+                </li>
+                <li>
+                    <app-anchor 
+                        label="Anéis" 
+                        redirectTo="shop" 
+                        style="--text-color: var(--color-pearl); --line-color: var(--color-pearl);" 
+                    />
+                </li>
+                <li>
+                    <app-anchor 
+                        label="Brincos" 
+                        redirectTo="shop" 
+                        style="--text-color: var(--color-pearl); --line-color: var(--color-pearl);" 
+                    />
+                </li>
+                <li>
+                    <app-anchor 
+                        label="Pulseiras e braceletes" 
+                        redirectTo="shop" 
+                        style="--text-color: var(--color-pearl); --line-color: var(--color-pearl);" 
+                    />
+                </li>
+            </ul>
+        </div>
+        <div>
+            <h2>Seu clube</h2>
+            <ul>
+                <li>
+                    <app-anchor 
+                        label="Cartão Wild Club" 
+                        redirectTo="shop" 
+                        style="--text-color: var(--color-pearl); --line-color: var(--color-pearl);" 
+                    />
+                </li>
+                <li>
+                    <app-anchor 
+                        label="Minha conta" 
+                        redirectTo="shop" 
+                        style="--text-color: var(--color-pearl); --line-color: var(--color-pearl);" 
+                    />
+                </li>
+                <li>
+                    <app-anchor 
+                        label="Lista de desejos" 
+                        redirectTo="shop" 
+                        style="--text-color: var(--color-pearl); --line-color: var(--color-pearl);" 
+                    />
+                </li>
+                <li>
+                    <app-anchor 
+                        label="Sacola" 
+                        redirectTo="shop" 
+                        style="--text-color: var(--color-pearl); --line-color: var(--color-pearl);" 
+                    />
+                </li>
+            </ul>
+        </div>
     </div>
 
-    <hr>
+    <div class="base">
+        <p>© 2026 Today Wild Club</p>
 
-    <div></div>
+        <div class="policies">
+            <app-anchor 
+                label="Privacidade" 
+                redirectTo="shop" 
+                style="--text-color: var(--color-muted); --line-color: transparent;" 
+            />
+            <app-anchor 
+                label="Trocas" 
+                redirectTo="shop" 
+                style="--text-color: var(--color-muted); --line-color: transparent;" 
+            />
+            <app-anchor 
+                label="Contato" 
+                redirectTo="shop" 
+                style="--text-color: var(--color-muted); --line-color: transparent;" 
+            />
+        </div>
+
+        <app-button variant="thin">
+            <span>Voltar ao topo</span>
+        </app-button>
+    </div>
 </footer>

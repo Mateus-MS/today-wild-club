@@ -1,5 +1,7 @@
-import { Component } from '@angular/core';
+import { Component, input } from '@angular/core';
 import { RouterLink } from '@angular/router';
+
+export type Variant = 'dark' | 'light';
 
 @Component({
 	imports: [RouterLink],
@@ -7,15 +9,29 @@ import { RouterLink } from '@angular/router';
 	styles: `
 		@use 'colors' as c;
 
-		a {
+		.a {
 			font-family: "brand-serif";
-			color: c.$ink;
-			font-size: x-large;
+			font-size: var(--font-size, x-large);
 			font-weight: 400;
+
+			&--light {
+				color: c.$pearl;
+			}
+
+			&--dark {
+				color: c.$ink;
+			}
 		}
 	`,
 	template: `
-		<a routerLink="/">Today Wild Club</a>
+		<a 
+			routerLink="/"
+			class="a"
+			[class.a--light]="variant() === 'light'"
+			[class.a--dark]="variant() === 'dark'"
+		>Today Wild Club</a>
 	`,
 })
-export class BrandTitle {}
+export class BrandTitle {
+	variant = input.required<Variant>();
+}

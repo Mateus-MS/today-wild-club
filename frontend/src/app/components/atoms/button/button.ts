@@ -43,7 +43,7 @@ export type ButtonVariant = 'heavy' | 'light' | 'thin';
 
 			&--light {
 				background-color: var(--background-color, c.$pearl);
-				border-color: c.$ink;
+				border-color: c.$pearl;
 				color: c.$ink;
 				@include t.transition-colors();
 

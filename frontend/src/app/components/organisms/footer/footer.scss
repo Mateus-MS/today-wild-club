@@ -102,6 +102,11 @@ footer  {
         @include bp.on-desktop {
             grid-column: unset;
         }
+
+        p {
+            color: c.$muted;
+            margin: 1rem 0px 1.5rem 0px;
+        }
     }
 
     p {
@@ -132,16 +137,40 @@ footer  {
     display: flex;
     align-items: center;
     justify-content: space-between;
+    flex-wrap: wrap;
 
     margin-top: 2rem;
 
+    p {
+        order: 1;
+    }
+
     .policies {
         display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
         gap: 1.2rem;
+        order: 3;
+        flex-basis: 100%;
+        margin-top: 1rem;
+
+        @include bp.on-desktop {
+            flex-basis: unset;
+            order: 2;
+            margin: unset;
+        }
 
         app-anchor {
             font-size: .85rem;
             letter-spacing: .5px;
+        }
+    }
+
+    app-button {
+        order: 2;
+
+        @include bp.on-desktop {
+            order: 3;
         }
     }
 }

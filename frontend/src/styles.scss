@@ -14,6 +14,8 @@
     padding: 0px;
     margin: 0px;
     box-sizing: border-box;
+    font-synthesis: none;
+    -webkit-font-smoothing: antialiased;
 }
 
 a {
@@ -26,7 +28,6 @@ li {
 
 p {
     font-family: 'brand-sans-serif';
-    color: c.$muted;
 }
 
 @font-face {

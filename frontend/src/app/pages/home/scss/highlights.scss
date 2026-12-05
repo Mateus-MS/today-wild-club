@@ -1,0 +1,24 @@
+@use 'colors' as c;
+@use 'utilities/breakpoints' as bp;
+
+#highlights {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+
+    .highlights-holder {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
+
+        @include bp.on-desktop {
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+            gap: 2rem;
+        }
+    }
+
+    app-anchor {
+        width: fit-content;
+        margin-left: auto;
+    }
+}

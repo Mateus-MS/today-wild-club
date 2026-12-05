@@ -1,0 +1,23 @@
+@use 'colors' as c;
+
+:host {
+    --vertical-spacing: 4rem;
+    
+    display: flex;
+    flex-direction: column;
+    gap: var(--vertical-spacing);
+    background-color: c.$pearl;
+    
+    > section:last-child {
+        padding-bottom: var(--vertical-spacing);
+    }
+}
+
+section {
+    padding: 0px var(--gut);
+}
+
+.section-title{
+    color: c.$ink;
+    font-size: clamp(38px, 4.6vw, 68px);
+}

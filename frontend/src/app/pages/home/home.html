@@ -1,4 +1,4 @@
-<section id="hero">
+<main id="hero">
     <div class="hero-image">
         <img src="imgs/hero-woman.jpg" />
     </div>
@@ -9,9 +9,10 @@
         <app-button variant="light">Entre na selva</app-button>
         <span>Uma carta de amor ao exagero</span>
     </div>
-</section>
+</main>
+
 <section id="highlights">
-    <h2>Conheça sua nova obsessão.</h2>
+    <h2 class="section-title">Conheça sua nova obsessão.</h2>
 
     <div class="highlights-holder">
         <app-item-card tag="Novo" />
@@ -21,4 +22,46 @@
     </div>
 
     <app-anchor label="Ver todas as peças" redirectTo="shop"></app-anchor>
+</section>
+
+<section id="proof">
+    <h2 class="section-title">Quem usa, volta.</h2>
+
+    <div class="proof-holder">
+        <figure class="proof-card tone-pearl">
+            <app-rating [rating]="3" />
+            <blockquote>Chegou numa caixa linda e o anel é ainda mais bonito ao vivo. Já me perguntaram onde comprei três vezes.</blockquote>
+            <app-avatar [username]="'Mateus Alves'">
+                <small>Lisboa</small>
+            </app-avatar>
+        </figure>
+        <figure class="proof-card tone-rose">
+            <app-rating [rating]="3" />
+            <blockquote>Os brincos são leves e o dourado tem aquele ar de joia de família. Voltei para comprar o segundo par.</blockquote>
+            <app-avatar [username]="'Mateus Alves'">
+                <small>Lisboa</small>
+            </app-avatar>
+        </figure>
+        <figure class="proof-card featured" style="--background-color: var(--color-red);">
+            <app-rating [rating]="3" style="--star-color: #f6d98b;" />
+            <blockquote>Usei o bracelete num casamento e ninguém falou de outra coisa. Pesado na medida certa.</blockquote>
+            <app-avatar [username]="'Mateus Alves'">
+                <small>Lisboa</small>
+            </app-avatar>
+        </figure>
+        <figure class="proof-card tone-rose">
+            <app-rating [rating]="3" />
+            <blockquote>Escolhi o tamanho pelo guia e serviu à primeira. Atendimento rápido quando tive uma dúvida.</blockquote>
+            <app-avatar [username]="'Mateus Alves'">
+                <small>Lisboa</small>
+            </app-avatar>
+        </figure>
+        <figure class="proof-card tone-pearl">
+            <app-rating [rating]="3" />
+            <blockquote>A gargantilha é o tipo de peça que muda o look inteiro. Valeu cada centavo.</blockquote>
+            <app-avatar [username]="'Mateus Alves'">
+                <small>Lisboa</small>
+            </app-avatar>
+        </figure>
+    </div>
 </section>

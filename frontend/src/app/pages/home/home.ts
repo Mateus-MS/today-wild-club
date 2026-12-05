@@ -2,11 +2,13 @@ import { Component } from '@angular/core';
 import { Button } from '../../components/atoms/button/button';
 import { Anchor } from '../../components/atoms/anchor/anchor';
 import { ItemCard } from '../../components/organisms/item-card/item-card';
+import { RatingComponent } from '../../components/atoms/rating/rating.component';
+import { Avatar } from '../../components/atoms/avatar/avatar';
 
 @Component({
-	imports: [Button, Anchor, ItemCard],
+	imports: [Button, Anchor, ItemCard, RatingComponent, Avatar],
 	selector: 'app-home',
-	styleUrl: './home.scss',
+	styleUrls: ['./scss/main.scss', './scss/hero.scss', './scss/highlights.scss', './scss/proof.scss'],
 	templateUrl: './home.html',
 })
 export class Home {}

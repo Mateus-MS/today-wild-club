@@ -1,0 +1,112 @@
+@use 'colors' as c;
+@use 'utilities/breakpoints' as bp;
+
+#proof {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+
+    .proof-holder {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 1rem;
+        
+        @include bp.on-desktop {
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+
+        :nth-child(1) {
+            order: 2;
+
+            @include bp.on-desktop {
+                order: unset;
+            }
+        }
+        :nth-child(2) {
+            order: 1;
+            @include bp.on-desktop {
+                order: unset;
+            }
+        }
+
+        .proof-card {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+            padding: 1.5rem;
+            
+            font-family: 'brand-sans-serif';
+
+            color: c.$ink;
+
+            @include bp.on-desktop {
+                padding: 2rem;
+            }
+
+            > * {
+                position: relative;
+                z-index: 1;
+            }
+
+            blockquote {
+                text-wrap: pretty;
+                font-size: 19px;
+                line-height: 1.55;
+            }
+
+            small {
+                color: c.$muted;
+                line-height: .85;
+            }
+
+            &.tone-pearl {
+                background-color: white;
+                border: 1px solid c.$silver;
+            }
+
+            &.tone-rose {
+                background-color: c.$rose;
+                border: 1px solid c.$silver;
+
+                small {
+                    color: c.$red-darker;
+                }
+            }
+
+            &.featured {
+                order: -1;
+                grid-area: auto / 1 / auto / -1;
+                min-height: 420px;
+
+                color: c.$pearl;
+                background-color: c.$red-darker;
+                justify-content: flex-end;
+                background-image: url("/imgs/necklace-1.jpg");
+                position: relative;
+                background-size: cover;
+
+                @include bp.on-desktop {
+                    min-height: unset;
+                    grid-area: 1 / 2 / span 2;
+                }
+
+                blockquote {
+                    font-family: 'brand-serif';
+                    font-size: clamp(28px, 2.7vw, 40px);
+                    line-height: 1.18;
+                }
+
+                small {
+                    color: c.$rose;
+                }
+
+                &::before {
+                    content: "";
+                    background: linear-gradient(#0000, #1c0c12e6 52%, #1c0c12f5);
+                    position: absolute;
+                    inset: 20% 0 0;
+                }
+            }
+        }
+    }
+}

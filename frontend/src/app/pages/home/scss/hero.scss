@@ -1,11 +1,6 @@
 @use 'colors' as c;
 @use 'utilities/breakpoints' as bp;
 
-:host {
-    display: block;
-    background-color: c.$pearl;
-}
-
 #hero {
     width: 100%;
     height: calc(100dvh - var(--header-total-height));
@@ -77,33 +72,5 @@
             font-size: small;
             font-family: 'brand-sans-serif';
         }
-    }
-}
-
-#highlights {
-    display: flex;
-    flex-direction: column;
-    gap: 2rem;
-    padding: var(--gut);
-
-    h2 {
-        color: c.$ink;
-        font-size: clamp(38px, 4.6vw, 68px);
-    }
-
-    .highlights-holder {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 1rem;
-
-        @include bp.on-desktop {
-            grid-template-columns: 1fr 1fr 1fr 1fr;
-            gap: 2rem;
-        }
-    }
-
-    app-anchor {
-        width: fit-content;
-        margin-left: auto;
     }
 }

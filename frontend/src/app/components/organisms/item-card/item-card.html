@@ -1,1 +1,28 @@
-<p>item-card works!</p>
+<article>
+    <div class="image-wrapper">
+        <div class="actions">
+            <div class="top">
+                @if(tag() !== undefined) {
+                    <span class="tag">{{ tag() }}</span>
+                }
+    
+                <app-button class="favorite" variant="light" style="--v-pad: .5rem; --h-pad: .5rem;">
+                    <img src="svgs/icons/heart.svg">
+                </app-button>
+            </div>
+
+            <app-button class="main-action" variant="light">
+                <div class="button-content">
+                    Escolher tamanho <img src="svgs/icons/arrow.svg">
+                </div>
+            </app-button>
+        </div>
+        <img class="product" src="imgs/necklace-1.jpg" />
+    </div>
+    
+    <div class="metadata">
+        <h4 class="title">Gargantilha herança</h4>
+        <span class="price">€ 198</span>
+        <span class="category">Colares e gargantilhas</span>
+    </div>
+</article>

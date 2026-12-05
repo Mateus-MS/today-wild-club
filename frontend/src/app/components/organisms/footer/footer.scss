@@ -13,12 +13,9 @@ footer  {
     color: c.$pearl;
 
     width: 100%;
+    min-height: 100vh;
     height: fit-content;
-    padding: 5dvh 5dvw;
-    
-    @include bp.on-desktop {
-        height: 100dvh;
-    }
+    padding: var(--gut);
 }
 
 .lead {

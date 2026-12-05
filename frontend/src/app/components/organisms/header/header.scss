@@ -4,14 +4,18 @@
 @use 'utilities/visibility' as v;
 
 :host{
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+header {
+    border-bottom: 1px solid c.$silver;
+    background-color: c.$pearl;
     display: flex;
     align-items: center;
     justify-content: space-between;
     padding: 1rem 5dvw 1rem 5dvw;
-    position: sticky;
-    top: 0;
-    border-bottom: 1px solid c.$silver;
-    background-color: c.$pearl;
 }
 
 .links_holder {

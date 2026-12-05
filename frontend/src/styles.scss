@@ -8,6 +8,8 @@
     --color-silver: #{c.$silver};
     --color-muted: #{c.$muted};
     --color-pearl: #{c.$pearl};
+
+    --gut: clamp(20px, 5vw, 72px);
 }
 
 * {

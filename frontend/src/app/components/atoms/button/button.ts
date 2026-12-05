@@ -21,7 +21,7 @@ export type ButtonVariant = 'heavy' | 'light' | 'thin';
 			border-style: solid;
 			border-radius: 1000px;
 			cursor: pointer;
-			padding: var(--v-pad, .5rem) 1rem;
+			padding: var(--v-pad, .5rem) var(--h-pad, 1rem);
 			font-family: 'brand-sans-serif';
 			font-size: inherit;
 			font-weight: 600;

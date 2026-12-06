@@ -60,10 +60,6 @@ footer  {
     }
 
     & app-button {
-        @include bp.on-desktop {
-            width: fit-content;
-        }
-
         &:hover {
             img {
                 @include t.transition-transform();

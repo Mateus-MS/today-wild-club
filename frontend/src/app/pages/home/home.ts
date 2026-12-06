@@ -8,7 +8,15 @@ import { Avatar } from '../../components/atoms/avatar/avatar';
 @Component({
 	imports: [Button, Anchor, ItemCard, RatingComponent, Avatar],
 	selector: 'app-home',
-	styleUrls: ['./scss/main.scss', './scss/hero.scss', './scss/highlights.scss', './scss/proof.scss'],
+	styleUrls: [
+		'./scss/main.scss', 
+		'./scss/hero.scss', 
+		'./scss/highlights.scss',
+		'./scss/proof.scss',
+		'./scss/manifesto.scss',
+		'./scss/promise.scss',
+		'./scss/card.scss',
+	],
 	templateUrl: './home.html',
 })
 export class Home {}

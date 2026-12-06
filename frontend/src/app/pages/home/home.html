@@ -5,9 +5,12 @@
     <div class="hero-content">
         <h1>Faça uma entrada.</h1>
         <h2>Sem arrependimentos.</h2>
-        <p>Um pouco exagerado.<br>Inteiramente inesquecível.</p>
-        <app-button variant="light">Entre na selva</app-button>
-        <span>Uma carta de amor ao exagero</span>
+        <p>Anéis, brincos, colares e braceletes em banho de ouro, esmalte e pérolas. A partir de $88, com 30 dias para trocar ou devolver.</p>
+        <div class="actions-holder">
+            <app-button variant="light">Ver todas as peças</app-button>
+            <app-button variant="thin" style="--text-hover-color: var(--color-red); --main-color: var(--color-pearl);">Escolher o meu tamanho</app-button>
+        </div>
+        <small>Envio grátis acima de $150 · Embalagem de presente grátis</small>
     </div>
 </main>
 
@@ -22,6 +25,67 @@
     </div>
 
     <app-anchor label="Ver todas as peças" redirectTo="shop"></app-anchor>
+</section>
+
+<section id="manifesto">
+    <div class="manifesto-image">
+        <img src="imgs/editorial-hands.jpg">
+    </div>  
+    <div class="manifesto-content">
+        <h2 class="section-title">Luxo discreto?<br>Não conhecemos.</h2>
+        <p>Acreditamos que o mundo já tem coisas demais tentando desaparecer. Nós fazemos as peças que entram primeiro na sala. Um pouco de outros tempos. Um pouco indomável. Inteiramente, gloriosamente você.</p>
+        <app-button variant="thin"><span>Encontre sua peça marcante</span></app-button>
+    </div>
+</section>
+
+<section id="promise">
+    <div class="promise-header">
+        <h2 class="section-title">Sem arrependimentos.<br>Está por escrito.</h2>
+        <div class="promise-stat">
+            <span class="promise-days">30</span>
+            <div class="promise-text">
+                <strong>dias para trocar ou devolver</strong>
+                <p>a contar da receção, com a peça sem uso.</p>
+            </div>
+        </div>
+    </div>
+
+    <ol class="promise-steps-holder">
+        <li>
+            <div class="promise-step">
+                <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-ruler" aria-hidden="true"><path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z"></path><path d="m14.5 12.5 2-2"></path><path d="m11.5 9.5 2-2"></path><path d="m8.5 6.5 2-2"></path><path d="m17.5 15.5 2-2"></path></svg>
+                <h3>Escolha o tamanho</h3>
+                <p>Compare com um anel seu.</p>
+            </div>
+        </li>
+        <li>
+            <div class="promise-step">
+                <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-gift" aria-hidden="true"><path d="M12 7v14"></path><path d="M20 11v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8"></path><path d="M7.5 7a1 1 0 0 1 0-5A4.8 8 0 0 1 12 7a4.8 8 0 0 1 4.5-5 1 1 0 0 1 0 5"></path><rect x="3" y="7" width="18" height="4" rx="1"></rect></svg>
+                <h3>Receba em caixa de presente</h3>
+                <p>Envio grátis desde $150.</p>
+            </div>
+        </li>
+        <li>
+            <div class="promise-step">
+                <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-rotate-ccw" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path><path d="M3 3v5h5"></path></svg>
+                <h3>Não é amor? Devolva</h3>
+                <p>Sem ressentimentos.</p>
+            </div>
+        </li>
+    </ol>
+
+    <div class="promise-footer">
+        <app-button variant="heavy">Abrir o guia de tamanhos</app-button>
+        <app-anchor label="Trocas e devoluções"></app-anchor>
+    </div>
+</section>
+
+<section id="card">
+    <div class="card-copy">
+        <h2 class="section-title">A cada compra,<br>uma pegada.</h2>
+        <p>Junte cinco pegadas e a sexta é um brinde por nossa conta. Sem mensalidade, sem letras miúdas.</p>
+        <app-button variant="heavy">Quero meu cartão</app-button>
+    </div>
 </section>
 
 <section id="proof">

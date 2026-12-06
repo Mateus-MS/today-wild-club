@@ -26,18 +26,17 @@ export type ButtonVariant = 'heavy' | 'light' | 'thin';
 			font-size: inherit;
 			font-weight: 600;
 			text-wrap: nowrap;
-			width: 100%;
 			height: 100%;
 
 			&--thin {
-				background-color: var(--background-color, c.$pearl);
-				border-color: c.$ink;
-				color: c.$ink;
+				background-color: var(--background-color, transparent);
+				border-color: var(--main-color, c.$ink);
+				color: var(--main-color, c.$ink);
 				@include t.transition-colors();
 
 				&:hover{
-					color: c.$pearl;
-					background-color: var(--background-hover-color, c.$ink);
+					color: var(--text-hover-color, c.$pearl);
+					background-color: var(--background-hover-color, var(--main-color, c.$ink));
 				}
 			}
 

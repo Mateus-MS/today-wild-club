@@ -1,0 +1,18 @@
+@use 'colors' as c;
+
+#card {
+    padding: unset;
+    background-color: c.$rose;
+    padding: var(--gut);
+
+    .card-copy {
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
+
+        p {
+            font-size: 1.2rem;
+            max-width: 38ch;
+        }
+    }
+}

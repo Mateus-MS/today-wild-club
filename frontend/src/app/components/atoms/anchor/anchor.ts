@@ -13,6 +13,7 @@ import { RouterLink } from '@angular/router';
 			color: var(--text-color, c.$ink);
 			font-weight: 500;
 			letter-spacing: 1px;
+			cursor: pointer;
 
 			&::after {
 				content: '';

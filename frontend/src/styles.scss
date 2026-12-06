@@ -42,8 +42,8 @@ p {
 
 @font-face {
     font-family: 'brand-sans-serif';
-    src: url('/fonts/brand-sans-serif.woff2') format('woff2');
-    font-weight: 400;
+    src: url('/fonts/brand-sans-serif.ttf') format('truetype');
+    font-weight: 100 900;
     font-style: normal;
     font-display: swap;
 }

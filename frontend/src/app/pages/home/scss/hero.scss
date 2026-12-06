@@ -2,16 +2,17 @@
 @use 'utilities/breakpoints' as bp;
 
 #hero {
-    width: 100%;
-    height: calc(100dvh - var(--header-total-height));
-
-    grid-template-rows: minmax(200px, 1fr) auto;
+    grid-template-columns: 1fr;
+    grid-template-rows: minmax(200px, 50vh) auto;
     display: grid;
+    height: fit-content;
 
     color: c.$pearl; 
 
     @include bp.on-desktop {
+        height: calc(100dvh - var(--header-total-height, 0px));
         grid-template-columns: 57fr 43fr;
+        grid-template-rows: unset;
     }
 
     .hero-image {
@@ -52,6 +53,11 @@
 
         h2 {
             font-family: 'brand-serif';
+            font-size: 2rem;
+            
+            @include bp.on-desktop {
+                font-size: 2.75rem;
+            }
         }
 
         p {
@@ -62,11 +68,18 @@
             margin: unset;
         }
 
-        app-button {
-            width: fit-content;
+        .actions-holder {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+
+            app-button {
+                width: fit-content;
+            }
         }
 
-        span {
+
+        small {
             display: block;
             margin-left: auto;
             font-size: small;

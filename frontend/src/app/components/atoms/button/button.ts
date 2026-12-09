@@ -8,6 +8,7 @@ export type ButtonVariant = 'heavy' | 'light' | 'thin';
 	styles: `
 		@use 'colors' as c;
 		@use 'utilities/transitions' as t;
+        @use 'utilities/theme' as theme;
 
 		:host {
 			display: block;
@@ -30,13 +31,13 @@ export type ButtonVariant = 'heavy' | 'light' | 'thin';
 
 			&--thin {
 				background-color: var(--background-color, transparent);
-				border-color: var(--main-color, c.$ink);
-				color: var(--main-color, c.$ink);
+				border-color: var(--main-color, var(--border-color));
+				color: var(--main-color, var(--text-primary));
 				@include t.transition-colors();
 
 				&:hover{
-					color: var(--text-hover-color, c.$pearl);
-					background-color: var(--background-hover-color, var(--main-color, c.$ink));
+					color: var(--text-hover-color, var(--bg-surface));
+					background-color: var(--background-hover-color, var(--main-color, var(--text-primary)));
 				}
 			}
 

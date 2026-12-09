@@ -10,6 +10,20 @@
     --color-pearl: #{c.$pearl};
 
     --gut: clamp(20px, 5vw, 72px);
+    
+    --bg-surface: #{c.$pearl};
+    --text-primary: #{c.$ink};
+    --border-color: #{c.$silver};
+    --bg-subtle: #{c.$rose};
+
+    --theme-transition: 200ms ease;
+    
+    &.dark-theme {
+        --bg-surface: #{c.$ink};
+        --text-primary: #{c.$pearl};
+        --border-color: #4a3a44;
+        --bg-subtle: #{c.$red-darker};
+    }
 }
 
 * {
@@ -18,6 +32,11 @@
     box-sizing: border-box;
     font-synthesis: none;
     -webkit-font-smoothing: antialiased;
+}
+
+button {
+    border: none;
+    background-color: transparent;
 }
 
 a {
@@ -30,6 +49,23 @@ li {
 
 p {
     font-family: 'brand-sans-serif';
+}
+
+hr {
+    border: 0px;
+    border-top: 1px solid var(--border-color);
+}
+
+html {
+    scrollbar-width: none;
+    -webkit-tap-highlight-color: transparent;
+    background-color: c.$pearl;
+}
+html::-webkit-scrollbar {
+    display: none;
+}
+html.no-scroll {
+    overflow: hidden;
 }
 
 @font-face {

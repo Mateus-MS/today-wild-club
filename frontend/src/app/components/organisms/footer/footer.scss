@@ -61,7 +61,7 @@ footer  {
 
     & app-button {
         &:hover {
-            img {
+            svg {
                 @include t.transition-transform();
 
                 transform: translateX(.20rem);

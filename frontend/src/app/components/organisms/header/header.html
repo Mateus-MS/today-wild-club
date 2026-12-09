@@ -1,48 +1,77 @@
 <header>
-    <ul class="links_holder">
-        <app-anchor
-            label="Loja"
-            redirectTo="shop"
-        />
+    <button class="burguer" (click)="menuDrawer.toggle()">
+        <svg aria-hidden="true" focusable="false" width="20" height="20">
+            <use href="svgs/icons.svg#icon-burguer"></use>
+        </svg>
+    </button>
 
-        <app-anchor
-            label="Colares"
-            redirectTo="shop"
-        />
+    <div class="left_actions">
+        <div class="custom_actions">
+            <app-theme-toggler variant="button" />
+            <app-language-switcher variant="dropdown" />
+        </div>
+    
+        <ul class="links_holder">
+            <app-anchor
+                [label]="copy().shopLabel"
+                redirectTo="shop"
+            />
+    
+            <app-anchor
+                [label]="copy().necklacesLabel"
+                redirectTo="shop"
+            />
+    
+            <app-anchor
+                [label]="copy().ringsLabel"
+                redirectTo="shop"
+            />
+        </ul>
+    </div>
 
-        <app-anchor
-            label="Anéis"
-            redirectTo="shop"
-        />
-    </ul>
-
-    <app-brand-title variant="dark" class="title" />
+    <app-brand-title class="title" />
 
     <ul class="actions_holder">
         <li>
-            <button class="action">
-                <img src="svgs/icons/search.svg">
-            </button>
-        </li>
-        <li class="hide-on-mobile">
-            <button class="action">
-                <img src="svgs/icons/heart.svg">
-            </button>
-        </li>
-        <li class="hide-on-mobile">
-            <button class="action">
-                <img src="svgs/icons/cart.svg">
+            <button class="action" (click)="searchDrawer.toggle()">
+                <svg aria-hidden="true" focusable="false" width="20" height="20">
+                    <use href="svgs/icons.svg#icon-search"></use>
+                </svg>
             </button>
         </li>
         <li>
-            <div class="authenticate_actions">
-                <app-button variant="thin">
-                    <span>Entrar</span>
-                </app-button>
-                <app-button variant="heavy">
-                    <span>Criar conta</span>
-                </app-button>
-            </div>
+            <button class="action">
+                <svg aria-hidden="true" focusable="false" width="20" height="20">
+                    <use href="svgs/icons.svg#icon-heart"></use>
+                </svg>
+            </button>
+        </li>
+        <li>
+            <button class="action" (click)="wishlistDrawer.toggle()">
+                <svg aria-hidden="true" focusable="false" width="20" height="20">
+                    <use href="svgs/icons.svg#icon-cart"></use>
+                </svg>
+            </button>
+        </li>
+
+        <li class="authenticate_actions">
+            <app-button variant="thin">
+                <span>{{copy().signUpLabel}}</span>
+            </app-button>
+            <app-button variant="heavy">
+                <span>{{copy().signInLabel}}</span>
+            </app-button>
         </li>
     </ul>
+
 </header>
+
+<app-menu-drawer #menuDrawer />
+
+<app-search-drawer #searchDrawer />
+
+<app-drawer #wishlistDrawer>
+    <ul class="wishlist-content">
+
+    </ul>
+</app-drawer>

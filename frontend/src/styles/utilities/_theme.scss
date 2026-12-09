@@ -1,0 +1,9 @@
+@mixin on-dark-mode {
+    :root.dark-theme & {
+        @content;
+    }
+
+    :host-context(.dark-theme) {
+        @content;
+    }
+}

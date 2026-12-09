@@ -117,14 +117,14 @@ article:hover, article:focus-within {
         
         gap: .5rem;
 
-        img {
+        svg {
             display: none;
         }
 
         @include bp.on-desktop {
             justify-content: space-between;
 
-            img {
+            svg {
                 display: block;
                 width: 1rem;
                 height: 1rem;

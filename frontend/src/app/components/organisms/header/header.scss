@@ -2,30 +2,60 @@
 @use 'utilities/transitions' as u;
 @use 'utilities/breakpoints' as b;
 @use 'utilities/visibility' as v;
+@use 'utilities/theme' as theme;
 
 :host{
+    display: block;
     position: sticky;
     top: 0;
-    z-index: 999;
+    z-index: 99;
 }
 
 header {
-    border-bottom: 1px solid c.$silver;
-    background-color: c.$pearl;
+    border-bottom: 1px solid var(--border-color);
+    background-color: var(--bg-surface);
+    color: var(--text-primary);
     display: flex;
     align-items: center;
     justify-content: space-between;
     padding: 1rem 5dvw 1rem 5dvw;
+    gap: 1rem;
+
+    transition: 
+        border var(--theme-transition),
+        background-color var(--theme-transition),
+        color var(--theme-transition);
 }
 
-.links_holder {
-    gap: 1rem;
+.burguer {
+    color: var(--text-primary);
+    transition: color var(--theme-transition);
+
+    @include v.hide-on-desktop();
+}
+
+.left_actions {
     display: flex;
-    
+    gap: 1.5rem;
+
     @include v.hide-on-mobile();
 }
 
+.custom_actions {
+    display: flex;
+    gap: .5rem;
+}
+
+.links_holder {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
 .title {
+    --font-size: 1.25rem;
+    color: inherit;
+
     @include b.on-desktop {
         position: absolute;
         transform: translateX(-50%);
@@ -40,26 +70,21 @@ header {
 }
 
 .action {
-    background-color: transparent;
-    border: 0px;
     cursor: pointer;
     padding: .5rem;
-    border-radius: 100px;
+    border-radius: 100%;
     width: 2.5rem;
     height: 2.5rem;
     display: grid;
     place-items: center;
-    color: c.$ink;
 
-    @include u.transition-colors();
+    color: var(--text-primary);
+    transition: 
+        color var(--theme-transition), 
+        background-color .2s ease;
 
     &:hover {
-        background-color: c.$rose;
-    }
-
-    & img { 
-        width: 80%;
-        height: 80%;
+        background-color: var(--bg-subtle);
     }
 }
 
@@ -68,10 +93,25 @@ header {
     align-items: center;
     gap: .5rem;
     margin-left: .5rem;
+
+    @include v.hide-on-mobile();
 }
 
-hr {
-    border: 0px;
-    border-top: 1px solid c.$silver;
-    margin: 1rem 0px;
+.wishlist-content {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 90%;
+    height: 100%;
+    background-color: c.$pearl;
+    transform: translateX(100%);
+    transition: transform 0.25s ease;
+
+    @include b.on-desktop {
+        width: 40%;
+    }
+
+    app-drawer[data-open="true"] & {
+        transform: translateX(0);
+    }
 }

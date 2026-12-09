@@ -22,8 +22,8 @@ import { Component, computed, input } from '@angular/core';
 
 				--local-fill: clamp(0%, calc((var(--rating) - var(--i)) * 100%), 100%);
 
-				-webkit-mask: url("/svgs/icons/star.svg") center / contain no-repeat;
-				mask: url("/svgs/icons/star.svg") center / contain no-repeat;
+				-webkit-mask: url("/svgs/star.svg") center / contain no-repeat;
+				mask: url("/svgs/star.svg") center / contain no-repeat;
 					
 				background: linear-gradient(
 					to right,

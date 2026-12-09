@@ -10,7 +10,7 @@ import { RouterLink } from '@angular/router';
 
 		a {
 			font-family: 'brand-sans-serif';
-			color: var(--text-color, c.$ink);
+			color: inherit;
 			font-weight: 500;
 			letter-spacing: 1px;
 			cursor: pointer;
@@ -20,7 +20,7 @@ import { RouterLink } from '@angular/router';
 				display: block;
 				height: 2px;
 				width: 0%;
-				background-color: var(--line-color, c.$red);
+				background-color: var(--line-color, var(--bg-subtle));
 
 				@include u.transition-size();
 			}

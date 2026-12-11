@@ -1,5 +1,12 @@
 <svg style="position: absolute; width: 0; height: 0; overflow: hidden;" aria-hidden="true" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
 	<defs>
+		<symbol id="icon-trending" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" xmlns:xlink="http://www.w3.org/1999/xlink">
+			<path d="M16 7h6v6" />
+			<path d="M22 7l-8.5 8.5-5-5L2 17" />
+		</symbol>
+		<symbol id="icon-close" viewBox="0 0 32 32" fill="currentColor" xmlns:xlink="http://www.w3.org/1999/xlink">
+			<polygon points="17.4141 16 26 7.4141 24.5859 6 16 14.5859 7.4143 6 6 7.4141 14.5859 16 6 24.5859 7.4143 26 16 17.4141 24.5859 26 26 24.5859 17.4141 16" />
+		</symbol>
 		<symbol id="icon-chevron" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true" class="lucide lucide-chevron-down lang-chevron">
 			<path d="M6 9l6 6 6-6" />
 		</symbol>

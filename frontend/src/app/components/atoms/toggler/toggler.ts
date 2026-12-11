@@ -28,7 +28,7 @@ interface OptionContext<O> {
             display: inline-flex;
             align-items: center;
 
-            background-color: white;
+            background-color: var(--bg-surface);
             border-radius: 100px;
             padding: 3px;
             border: 1px solid c.$silver;
@@ -38,10 +38,6 @@ interface OptionContext<O> {
             box-sizing: border-box;
 
             transition: border-color var(--theme-transition);
-
-            @include theme.on-dark-mode {
-                background-color: c.$field;
-			}
         }
 
         .thumb {    

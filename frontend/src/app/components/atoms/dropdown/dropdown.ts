@@ -90,7 +90,7 @@ interface SelectedContext<O> {
 
 			padding: .5rem;
 
-			background-color: var(--bg-surface);
+			background-color: var(--bg-background);
 			border: 1px solid var(--border-color);
 
 			transform: translateY(-20px);

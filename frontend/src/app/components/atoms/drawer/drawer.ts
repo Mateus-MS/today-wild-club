@@ -1,11 +1,11 @@
-import { Component, inject, OnDestroy, signal, Signal } from '@angular/core';
+import { Component, inject, OnDestroy, output, signal, Signal } from '@angular/core';
 import { ScrollLockService } from '../../../services/scrollLockService.service';
 
 @Component({
 	imports: [],
 	selector: 'app-drawer',
 	host: {
-		'[attr.data-open]': 'openned()',
+		'[attr.data-open]': 'opened()',
 	},
 	styles: `
 		:host {
@@ -57,22 +57,25 @@ import { ScrollLockService } from '../../../services/scrollLockService.service';
 export class Drawer implements OnDestroy {
 	private scrollLock = inject(ScrollLockService);
 
-	protected openned = signal<boolean>(false);
+	protected opened = signal<boolean>(false);
+	readonly closed = output<void>();
 
 	open() {
-		this.openned.set(true);
+		this.opened.set(true);
 		this.scrollLock.lock();
 	}
 
-	close() {
-		this.openned.set(false);
+	close(): void {
+		if (!this.opened()) return;
+		this.opened.set(false);
 		this.scrollLock.unlock();
+		this.closed.emit();
 	}
 
 	toggle() {
-		this.openned.set(!this.openned());
+		this.opened.set(!this.opened());
 
-		if(this.openned()) {
+		if(this.opened()) {
 			this.scrollLock.lock();
 		} else {
 			this.scrollLock.unlock();
@@ -80,7 +83,7 @@ export class Drawer implements OnDestroy {
 	}
 
 	ngOnDestroy(): void {
-		if (this.openned()) {
+		if (this.opened()) {
 			this.scrollLock.unlock();
 		}
 	}

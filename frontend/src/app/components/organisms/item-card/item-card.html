@@ -1,33 +1,39 @@
 <article>
     <div class="image-wrapper">
-        <div class="actions">
-            <div class="top">
-                @if(tag() !== undefined) {
-                    <span class="tag">{{ tag() }}</span>
-                }
+        @if(includeActions()) {
+            <div class="actions">
+                <div class="top">
+                    @if(tag() !== undefined) {
+                        <span class="tag">{{ tag() }}</span>
+                    }
+        
+                    <app-button class="favorite" variant="light" style="--v-pad: .5rem; --h-pad: .5rem;">
+                        <svg aria-hidden="true" focusable="false" width="20" height="20" >
+                            <use href="svgs/icons.svg#icon-heart"></use>
+                        </svg>
+                    </app-button>
+                </div>
     
-                <app-button class="favorite" variant="light" style="--v-pad: .5rem; --h-pad: .5rem;">
-                    <svg aria-hidden="true" focusable="false" width="20" height="20" >
-                        <use href="svgs/icons.svg#icon-heart"></use>
-                    </svg>
+                <app-button class="main-action" variant="light">
+                    <div class="button-content">
+                        Escolher tamanho 
+                        <svg aria-hidden="true" focusable="false" width="20" height="20" >
+                            <use href="svgs/icons.svg#icon-arrow"></use>
+                        </svg>
+                    </div>
                 </app-button>
             </div>
-
-            <app-button class="main-action" variant="light">
-                <div class="button-content">
-                    Escolher tamanho 
-                    <svg aria-hidden="true" focusable="false" width="20" height="20" >
-                        <use href="svgs/icons.svg#icon-arrow"></use>
-                    </svg>
-                </div>
-            </app-button>
-        </div>
-        <img class="product" src="imgs/necklace-1.jpg" />
+        }
+        <img class="product" [src]="props().imageLink" />
     </div>
     
     <div class="metadata">
-        <h4 class="title">Gargantilha herança</h4>
-        <span class="price">€ 198</span>
-        <span class="category">Colares e gargantilhas</span>
+        <h4 class="title">{{ props().title }}</h4>
+        <span class="price">
+            @if(props().price !== undefined) {
+                € {{ props().price }}
+            }
+        </span>
+        <span class="category">{{ props().category }}</span>
     </div>
 </article>

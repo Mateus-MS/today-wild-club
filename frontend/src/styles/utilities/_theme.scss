@@ -3,7 +3,7 @@
         @content;
     }
 
-    :host-context(.dark-theme) {
+    :host-context(.dark-theme) & {
         @content;
     }
 }

@@ -140,6 +140,9 @@ article:hover, article:focus-within {
 
     .title {
         font-size: 1.175rem;
+        color: var(--text-primary);
+
+        transition: color var(--theme-transition);
 
         order: 1;
     }

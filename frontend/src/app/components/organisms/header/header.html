@@ -1,5 +1,5 @@
 <header>
-    <button class="burguer" (click)="menuDrawer.toggle()">
+    <button class="burguer" (click)="toggleDrawer('menu')">
         <svg aria-hidden="true" focusable="false" width="20" height="20">
             <use href="svgs/icons.svg#icon-burguer"></use>
         </svg>
@@ -33,7 +33,7 @@
 
     <ul class="actions_holder">
         <li>
-            <button class="action" (click)="searchDrawer.toggle()">
+            <button class="action" (click)="toggleDrawer('search')">
                 <svg aria-hidden="true" focusable="false" width="20" height="20">
                     <use href="svgs/icons.svg#icon-search"></use>
                 </svg>
@@ -66,9 +66,9 @@
 
 </header>
 
-<app-menu-drawer #menuDrawer />
+<app-menu-drawer #menuDrawer (closed)="onDrawerClosed('menu')" />
 
-<app-search-drawer #searchDrawer />
+<app-search-drawer #searchDrawer (closed)="onDrawerClosed('search')" />
 
 <app-drawer #wishlistDrawer>
     <ul class="wishlist-content">

@@ -1,5 +1,5 @@
 import { Component, computed, inject, viewChild } from '@angular/core';
-import { Drawer } from '../../../drawer/drawer';
+import { Drawer } from '../../../../atoms/drawer/drawer';
 import { Anchor } from '../../../../atoms/anchor/anchor';
 import { Button } from '../../../../atoms/button/button';
 import { LocaleService } from '../../../../../core/i18n/locale.service';
@@ -27,7 +27,7 @@ import { LanguageSwitcher } from '../language-switcher/language-switcher';
             min-width: 75%;
             max-width: 100%;
 			height: 100%;
-			background-color: var(--bg-surface);
+			background-color: var(--bg-background);
 			transform: translateX(-100%);
 			transition: 
                 transform .3s ease, 

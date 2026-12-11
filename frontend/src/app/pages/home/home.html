@@ -1,6 +1,7 @@
 <main id="hero">
-    <div class="hero-image">
-        <img src="imgs/hero-woman.jpg" />
+    <div class="hero-images">
+        <img id="hero-img" src="imgs/hero.jpg" loading="lazy" />
+        <img id="hero-img-dark" src="imgs/hero-dark.jpg" loading="lazy" />
     </div>
     <div class="hero-content">
         <h1>Faça uma entrada.</h1>
@@ -18,10 +19,43 @@
     <h2 class="section-title">Conheça sua nova obsessão.</h2>
 
     <div class="highlights-holder">
-        <app-item-card tag="Novo" />
-        <app-item-card />
-        <app-item-card />
-        <app-item-card />
+        <app-item-card 
+            tag="Novo"
+            [includeActions]="false" 
+            [props]='{
+                imageLink: "imgs/necklace-1.jpg",
+                title: "Gargantilha herança",
+                category: "Colares e gargantilhas",
+                price: "198",	
+            }'
+        />
+        <app-item-card 
+            [includeActions]="false" 
+            [props]='{
+                imageLink: "imgs/necklace-1.jpg",
+                title: "Gargantilha herança",
+                category: "Colares e gargantilhas",
+                price: "198",	
+            }'
+        />
+        <app-item-card 
+            [includeActions]="false" 
+            [props]='{
+                imageLink: "imgs/necklace-1.jpg",
+                title: "Gargantilha herança",
+                category: "Colares e gargantilhas",
+                price: "198",	
+            }'
+        />
+        <app-item-card 
+            [includeActions]="false" 
+            [props]='{
+                imageLink: "imgs/necklace-1.jpg",
+                title: "Gargantilha herança",
+                category: "Colares e gargantilhas",
+                price: "198",	
+            }'
+        />
     </div>
 
     <app-anchor label="Ver todas as peças" redirectTo="shop"></app-anchor>

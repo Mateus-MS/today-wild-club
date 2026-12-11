@@ -11,7 +11,8 @@
 
     --gut: clamp(20px, 5vw, 72px);
     
-    --bg-surface: #{c.$pearl};
+    --bg-background: #{c.$pearl};
+    --bg-surface: white;
     --text-primary: #{c.$ink};
     --border-color: #{c.$silver};
     --bg-subtle: #{c.$rose};
@@ -19,7 +20,8 @@
     --theme-transition: 200ms ease;
     
     &.dark-theme {
-        --bg-surface: #{c.$ink};
+        --bg-background: #{c.$ink};
+        --bg-surface: #{c.$field};
         --text-primary: #{c.$pearl};
         --border-color: #4a3a44;
         --bg-subtle: #{c.$red-darker};
@@ -54,6 +56,7 @@ p {
 hr {
     border: 0px;
     border-top: 1px solid var(--border-color);
+    transition: border-color var(--theme-transition);
 }
 
 html {
